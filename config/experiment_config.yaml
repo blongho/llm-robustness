@@ -1,0 +1,76 @@
+dataset:
+  qa:
+    n_samples: 500
+    name: repliqa
+    path: data/raw/qa.json
+    source: huggingface
+  summarization:
+    n_samples: 500
+    name: xsum
+    path: data/raw/xsum.json
+    source: huggingface
+evaluation:
+  primary_qa_metric: exact_match
+  primary_summarization_metric: rouge1
+  qa_metrics:
+  - exact_match
+  - f1
+  robustness:
+    performance_drop_formula: (clean - perturbed) / clean * 100
+  stability:
+    compute_stability: false
+  summarization_metrics:
+  - rouge1
+inference:
+  batch_size: 32
+  checkpoint_every: 50
+  max_retries: 3
+models:
+- max_new_tokens: 150
+  model_id: deepseek-ai/deepseek-llm-7b-chat
+  name: deepseek-7b-chat
+  revision: main
+  temperature: 0.0
+- max_new_tokens: 150
+  model_id: mistralai/Mistral-7B-Instruct-v0.2
+  name: mistral-7b
+  revision: main
+  temperature: 0.0
+#- name: llama-3.1-8b
+#  model_id: meta-llama/Llama-3.1-8B-Instruct
+#  revision: main
+#  temperature: 0.0
+#  max_new_tokens: 150
+output_dir: results
+perturbations:
+  paraphrase:
+    model: eugenesiow/bart-paraphrase
+    temperature: 0.7
+  random_insert:
+    num_words:
+    - 2
+    - 3
+    vocab:
+    - blah
+    - xyz
+    - randomword
+    - insert
+  stability_seeds:
+  - 101
+  - 102
+  - 103
+  types:
+  - typo_swap
+  - random_insert
+  - paraphrase
+  typo_swap:
+    word_swap_prob: 0.05
+plots:
+  dpi: 150
+  figure_size:
+  - 10
+  - 6
+  save_formats:
+  - png
+  - pdf
+random_seed: 42

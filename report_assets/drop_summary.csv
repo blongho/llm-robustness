@@ -1,0 +1,13 @@
+model,task,perturbation,mean_perturbed_score,aggregate_drop_pct
+DeepSeek,Question Answering,Paraphrase,0.08929147060759451,63.020299230101564
+Mistral,Question Answering,Paraphrase,0.09130511988810129,69.85353000669458
+DeepSeek,Question Answering,Random insert,0.23456058453375278,2.8576842844282133
+Mistral,Question Answering,Random insert,0.2918002680570304,3.6554791691794595
+DeepSeek,Question Answering,Typo swap,0.233953461761526,3.1091217206666935
+Mistral,Question Answering,Typo swap,0.2841435528049235,6.1835185264226205
+DeepSeek,Summarization,Paraphrase,0.19911079556327452,15.079584667806106
+Mistral,Summarization,Paraphrase,0.1997484007656786,7.223554307768058
+DeepSeek,Summarization,Random insert,0.23439641722762958,0.0303270998534151
+Mistral,Summarization,Random insert,0.21829608244536222,-1.391222959413169
+DeepSeek,Summarization,Typo swap,0.2300968165185842,1.8640994824196666
+Mistral,Summarization,Typo swap,0.2139106278685687,0.6456738909246812

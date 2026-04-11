@@ -1,0 +1,13 @@
+model,task,perturbation,instability
+DeepSeek,Question Answering,Paraphrase,0.025140462819501868
+Mistral,Question Answering,Paraphrase,0.028418827608764886
+DeepSeek,Question Answering,Random insert,0.017396808005567716
+Mistral,Question Answering,Random insert,0.011350675667170977
+DeepSeek,Question Answering,Typo swap,0.034623223761138903
+Mistral,Question Answering,Typo swap,0.03253123446843888
+DeepSeek,Summarization,Paraphrase,0.04936783699117
+Mistral,Summarization,Paraphrase,0.04858681431265889
+DeepSeek,Summarization,Random insert,0.03099915913766599
+Mistral,Summarization,Random insert,0.023545633705940344
+DeepSeek,Summarization,Typo swap,0.03858780051242819
+Mistral,Summarization,Typo swap,0.029978189981836156

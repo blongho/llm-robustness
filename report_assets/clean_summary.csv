@@ -1,0 +1,5 @@
+model,task,mean_clean_score
+DeepSeek,Question Answering,0.24146077104084623
+Mistral,Question Answering,0.30287167919951263
+DeepSeek,Summarization,0.23446752442788665
+Mistral,Summarization,0.21530076871914838
