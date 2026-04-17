@@ -239,6 +239,23 @@ jupyter notebook
 python scripts/generate_plots.py --input results/full_results.csv --output-dir report_assets
 ```
 
+### Hardware and Inference Configuration
+
+| Component | Specification |
+|-----------|---------------|
+| **Platform** | Google Colab |
+| **GPU** | NVIDIA A100-SXM4-80GB (single) |
+| **CUDA Version** | 13.0 |
+| **Framework** | Hugging Face Transformers |
+| **Quantization** | 4-bit (using `BitsAndBytesConfig`) |
+| **Device Mapping** | `device_map="auto"` |
+| **Decoding** | Deterministic (`temperature = 0.0`) |
+| **Max New Tokens** | 150 |
+| **Batch Size** | 32 |
+| **Global Random Seed** | 42 |
+| **Perturbation Seeds** | 101, 102, 103 |
+
+
 ## Cititaion
 <pre>
 @techreport{longho2026llmrobustness,
